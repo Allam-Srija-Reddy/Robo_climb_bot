@@ -1,0 +1,19 @@
+Robo Climb Bot: Detailed Component List
+
+Microcontroller: Arduino Uno R3 – The primary controller used to process commands and manage motor outputs.
+
+Motor Driver: L298N Dual H-Bridge Module – Used to control the speed and direction of the high-torque DC motors.
+
+Drive Motors: 4x High-Torque DC Gear Motors – Specifically chosen for their ability to provide the necessary power to climb steep inclines.
+
+Wheels: High-Grip Rubberized Wheels – Selected for maximum traction on the uneven and unpredictable surfaces of the Ramaiah University track.
+
+Chassis: Custom High-Clearance Frame – Designed to prevent the bot from bottoming out on sudden bumps and obstacles.
+
+Power Source: 11.1V 3S LiPo Battery – Provides high-discharge current to ensure the motors don't stall under heavy load.
+
+Chassis Hardware: M3 Bolts, Nuts, and Spacers – Used for structural integrity and secure mounting of all electronic components.
+
+Wiring: 22AWG Jumper Wires and Power Cables – Used for robust connections between the battery, driver, and Arduino.
+
+Switch: Heavy-Duty Toggle Switch – For emergency stop and power management.
